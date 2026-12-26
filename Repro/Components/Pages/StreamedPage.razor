@@ -1,0 +1,18 @@
+﻿@page "/streamed"
+@attribute [StreamRendering]
+
+<PageTitle>Streamed</PageTitle>
+
+<h1>With [StreamRendering]</h1>
+
+<ol>
+    <li>Press Tab until <strong>Archive</strong> has focus.</li>
+    <li>Press Enter.</li>
+    <li>Press Enter again.</li>
+    <li>To start over, click Streamed in the menu.</li>
+</ol>
+
+<p><strong>Expected:</strong> Archive runs twice.</p>
+<p><strong>Actual:</strong> Archive runs, focus jumps to Delete, then Delete runs.</p>
+
+<ActionList />

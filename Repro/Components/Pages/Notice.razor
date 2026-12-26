@@ -1,0 +1,6 @@
+﻿<div class="alert alert-warning fs-4"><strong>@Action</strong> ran at @DateTime.Now.ToString("HH:mm:ss")</div>
+
+@code {
+    [Parameter, EditorRequired]
+    public string Action { get; set; } = "";
+}

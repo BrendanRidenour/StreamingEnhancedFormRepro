@@ -1,0 +1,15 @@
+﻿@inject NavigationManager Navigation
+
+<form method="post" data-enhance @formname="@Name" @onsubmit="Run" class="d-inline-block me-3">
+    <button type="submit" class="btn btn-lg @ButtonClass">@Name</button>
+</form>
+
+@code {
+    [Parameter, EditorRequired]
+    public string Name { get; set; } = "";
+
+    [Parameter]
+    public string ButtonClass { get; set; } = "btn-secondary";
+
+    private void Run() => Navigation.NavigateTo(Navigation.GetUriWithQueryParameter("ran", Name));
+}

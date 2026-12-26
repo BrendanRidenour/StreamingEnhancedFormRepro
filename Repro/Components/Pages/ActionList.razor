@@ -1,0 +1,13 @@
+﻿@if (Ran is not null)
+{
+    <Notice Action="@Ran" />
+}
+
+<ActionForm Name="Delete" ButtonClass="btn-danger" />
+<ActionForm Name="Archive" />
+<ActionForm Name="Share" />
+
+@code {
+    [SupplyParameterFromQuery]
+    public string? Ran { get; set; }
+}
